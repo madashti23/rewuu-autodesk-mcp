@@ -1,0 +1,54 @@
+{
+  "mcp_manifest_version": "1.0",
+  "app_model": "C",
+  "mcp_spec_version": "2025-11-25",
+  "server": {
+    "name": "rewuu-feedback-forms-mcp",
+    "transport": "streamable-http"
+  },
+  "tools": [
+    {
+      "name": "create_form",
+      "description": "Makes and publishes a feedback form in the connected Rewuu business and returns its link."
+    },
+    {
+      "name": "list_forms",
+      "description": "Lists the connected business's feedback forms with their links, status and settings."
+    },
+    {
+      "name": "get_form",
+      "description": "Reads one feedback form with its link, status and settings."
+    },
+    {
+      "name": "list_rule_sets",
+      "description": "Lists the connected business's rule set choices for forms."
+    },
+    {
+      "name": "list_conversations",
+      "description": "Lists customer conversations, newest first, optionally for one form or since a date and time."
+    },
+    {
+      "name": "get_conversation",
+      "description": "Reads one customer conversation with every question and answer as written."
+    },
+    {
+      "name": "add_rule",
+      "description": "Adds one rule to a rule set when the business owner asks for it."
+    },
+    {
+      "name": "get_rule_set",
+      "description": "Reads one rule set with each rule's status."
+    },
+    {
+      "name": "send_event",
+      "description": "Sends an event to a form; the form's rules decide whether a conversation starts and the result returns the link to share."
+    }
+  ],
+  "resources": [],
+  "prompts": [],
+  "external_endpoints": [
+    "https://rewuu.com"
+  ],
+  "autodesk_apis_used": [],
+  "ai_llm_providers": []
+}
